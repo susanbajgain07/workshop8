@@ -1,0 +1,9 @@
+﻿.item-card {
+    border: 2px solid #007bff;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px;
+    width: 260px;
+    background-color: #f8f9fa;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}

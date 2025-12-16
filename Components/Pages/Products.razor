@@ -1,0 +1,23 @@
+﻿@page "/products"
+@using workshop8.Components.Layout
+@using workshop8.Models
+
+<h3>Products List</h3>
+
+<div class="products-container">
+    @foreach (var item in products)
+    {
+        <ProductCard Product="item" />
+    }
+</div>
+
+@code {
+    List<Product> products = new List<Product>
+    {
+        new Product { Id = 1, Name = "Mountain Bike", Price = 25000, LikesCount = 120, ImageUrl = "https://static-01.daraz.com.np/p/52c931c5ee9d3df814418cc47ee84a12.jpg" },
+        new Product { Id = 2, Name = "Road Bike", Price = 30000, LikesCount = 98, ImageUrl = "https://m.media-amazon.com/images/I/71BDgVPmPkL._AC_SL1500_.jpg" },
+        new Product { Id = 3, Name = "Electric Bike", Price = 45000, LikesCount = 150, ImageUrl = "https://m.media-amazon.com/images/I/71H8OQgcZ6L._AC_SL1500_.jpg" },
+        new Product { Id = 4, Name = "Kids Bike", Price = 15000, LikesCount = 60, ImageUrl = "https://img.drz.lazcdn.com/static/np/p/2a41c1fac2ae64c58c8a1a5015171fd1.jpg_720x720q80.jpg" },
+        new Product { Id = 5, Name = "Sports Bike", Price = 55000, LikesCount = 200, ImageUrl = "https://static.toiimg.com/photo/80452572.cms" }
+    };
+}

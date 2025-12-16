@@ -1,0 +1,16 @@
+﻿@using workshop8.Models
+
+<div class="main-card">
+
+    <div class="product-card">
+        <img src="@Product.ImageUrl" alt="@Product.Name" width="150" />
+        <h4>@Product.Name</h4>
+        <p>Price: Rs. @Product.Price</p>
+        <p>Likes: @Product.LikesCount</p>
+    </div>
+</div>
+
+@code {
+    [Parameter]
+    public Product Product { get; set; } = default!;
+}
